@@ -1,0 +1,10 @@
+# Visual Studio dosyaları
+.vs/
+[Bb]in/
+[Oo]bj/
+*.pdb
+*.user
+
+# Derlenmiş dosyalar
+*.exe
+*.dll
